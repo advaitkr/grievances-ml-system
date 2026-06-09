@@ -1,0 +1,51 @@
+complaint,department,sentiment,urgency,clean_text
+Auto drivers charging extra fare misbehaving,Transport,Negative,Low,auto driver charging extra fare misbehaving
+Manholes open without covers dangerous at night please fix this soon,Sanitation,Negative,Medium,manhole open without cover dangerous night please fix soon
+Wires hanging low near playground dangerous please fix this soon,Electricity,Negative,Medium,wire hanging low near playground dangerous please fix soon
+Water supply cut off for 3 days this has been ignored for weeks,Water Supply,Negative,High,water supply cut day ignored week
+Tempo drivers harassing passengers extra money urgent action needed,Transport,Negative,Critical,tempo driver harassing passenger extra money urgent action needed
+Large pothole on main road causing accidents authorities not responding,Roads,Negative,High,large pothole main road causing accident authority responding
+Sewage overflow outside house very unhygienic residents suffering daily,Sanitation,Negative,High,sewage overflow outside house unhygienic resident suffering daily
+Contaminated water supply causing illness residents suffering daily,Water Supply,Negative,High,contaminated water supply causing illness resident suffering daily
+Mosquito breeding stagnant water disease risk authorities not responding,Sanitation,Negative,High,mosquito breeding stagnant water disease risk authority responding
+Garbage not collected for 2 weeks foul smell urgent action needed,Sanitation,Negative,Critical,garbage collected week foul smell urgent action needed
+No bus service to our area after 8pm,Transport,Negative,Low,bus service area pm
+High tension wire fallen on road dangerous this has been ignored for weeks,Electricity,Negative,High,high tension wire fallen road dangerous ignored week
+Electricity bill extremely high this month wrong urgent action needed,Electricity,Negative,Critical,electricity bill extremely high month wrong urgent action needed
+Water meter reading wrong for 6 months,Water Supply,Negative,High,water meter reading wrong month
+No bus service to our area after 8pm urgent action needed,Transport,Negative,Critical,bus service area pm urgent action needed
+Bus never arrives on time daily problem please fix this soon,Transport,Negative,Medium,bus never arrives time daily problem please fix soon
+Speeding bus nearly hit pedestrians near school,Transport,Negative,Low,speeding bus nearly hit pedestrian near school
+Transformer burned whole street no power urgent action needed,Electricity,Negative,Critical,transformer burned whole street power urgent action needed
+No public transport near hospital emergency residents suffering daily,Transport,Negative,Low,public transport near hospital emergency resident suffering daily
+Electric pole leaning dangerously on road residents suffering daily,Electricity,Negative,High,electric pole leaning dangerously road resident suffering daily
+Driver using phone while driving dangerous authorities not responding,Transport,Negative,High,driver using phone driving dangerous authority responding
+Divider broken near school dangerous children authorities not responding,Roads,Negative,High,divider broken near school dangerous child authority responding
+Manholes open without covers dangerous at night residents suffering daily,Sanitation,Negative,High,manhole open without cover dangerous night resident suffering daily
+Overhead tank not filled regularly low pressure urgent action needed,Water Supply,Negative,Critical,overhead tank filled regularly low pressure urgent action needed
+No water since morning please help urgently,Water Supply,Negative,High,water since morning please help urgently
+No public transport near hospital emergency this has been ignored for weeks,Transport,Negative,High,public transport near hospital emergency ignored week
+Water tanker not coming for 5 days please fix this soon,Water Supply,Negative,Medium,water tanker coming day please fix soon
+Mosquito breeding stagnant water disease risk this has been ignored for weeks,Sanitation,Negative,High,mosquito breeding stagnant water disease risk ignored week
+No power supply since 2 days in area this has been ignored for weeks,Electricity,Negative,High,power supply since day area ignored week
+Bridge near market has cracks urgent repair urgent action needed,Roads,Negative,Critical,bridge near market crack urgent repair urgent action needed
+Traffic signals not working at busy junction authorities not responding,Roads,Negative,High,traffic signal working busy junction authority responding
+High tension wire fallen on road dangerous authorities not responding,Electricity,Negative,High,high tension wire fallen road dangerous authority responding
+Tempo drivers harassing passengers extra money please fix this soon,Transport,Negative,Medium,tempo driver harassing passenger extra money please fix soon
+Sewage overflow outside house very unhygienic authorities not responding,Sanitation,Negative,High,sewage overflow outside house unhygienic authority responding
+Mosquito breeding stagnant water disease risk residents suffering daily,Sanitation,Negative,High,mosquito breeding stagnant water disease risk resident suffering daily
+Bus never arrives on time daily problem authorities not responding,Transport,Negative,High,bus never arrives time daily problem authority responding
+Leaking water pipe on main road flooding residents suffering daily,Water Supply,Negative,High,leaking water pipe main road flooding resident suffering daily
+No bus service to our area after 8pm residents suffering daily,Transport,Negative,Low,bus service area pm resident suffering daily
+Mosquito breeding stagnant water disease risk,Sanitation,Negative,High,mosquito breeding stagnant water disease risk
+Dead animals near garbage dump not cleared urgent action needed,Sanitation,Negative,Critical,dead animal near garbage dump cleared urgent action needed
+Public toilet near market extremely dirty unusable please fix this soon,Sanitation,Negative,Medium,public toilet near market extremely dirty unusable please fix soon
+Dangerous pothole near hospital entrance repair,Roads,Negative,Medium,dangerous pothole near hospital entrance repair
+No electricity since yesterday evening urgent this has been ignored for weeks,Electricity,Negative,High,electricity since yesterday evening urgent ignored week
+Manholes open without covers dangerous at night authorities not responding,Sanitation,Negative,High,manhole open without cover dangerous night authority responding
+Leaking water pipe on main road flooding,Water Supply,Negative,High,leaking water pipe main road flooding
+Road completely broken vehicles getting damaged this has been ignored for weeks,Roads,Negative,High,road completely broken vehicle getting damaged ignored week
+Bus overcrowded unsafe for passengers daily,Transport,Negative,Low,bus overcrowded unsafe passenger daily
+Bus overcrowded unsafe for passengers daily urgent action needed,Transport,Negative,Critical,bus overcrowded unsafe passenger daily urgent action needed
+Drain overflow flooding our street after rain this has been ignored for weeks,Sanitation,Negative,High,drain overflow flooding street rain ignored week
+No water since morning please help urgently authorities not responding,Water Supply,Negative,High,water since morning please help urgently authority responding

@@ -1,0 +1,51 @@
+complaint,department,sentiment,urgency
+Auto drivers charging extra fare misbehaving,Transport,Negative,Low
+Manholes open without covers dangerous at night please fix this soon,Sanitation,Negative,Medium
+Wires hanging low near playground dangerous please fix this soon,Electricity,Negative,Medium
+Water supply cut off for 3 days this has been ignored for weeks,Water Supply,Negative,High
+Tempo drivers harassing passengers extra money urgent action needed,Transport,Negative,Critical
+Large pothole on main road causing accidents authorities not responding,Roads,Negative,High
+Sewage overflow outside house very unhygienic residents suffering daily,Sanitation,Negative,High
+Contaminated water supply causing illness residents suffering daily,Water Supply,Negative,High
+Mosquito breeding stagnant water disease risk authorities not responding,Sanitation,Negative,High
+Garbage not collected for 2 weeks foul smell urgent action needed,Sanitation,Negative,Critical
+No bus service to our area after 8pm,Transport,Negative,Low
+High tension wire fallen on road dangerous this has been ignored for weeks,Electricity,Negative,High
+Electricity bill extremely high this month wrong urgent action needed,Electricity,Negative,Critical
+Water meter reading wrong for 6 months,Water Supply,Negative,High
+No bus service to our area after 8pm urgent action needed,Transport,Negative,Critical
+Bus never arrives on time daily problem please fix this soon,Transport,Negative,Medium
+Speeding bus nearly hit pedestrians near school,Transport,Negative,Low
+Transformer burned whole street no power urgent action needed,Electricity,Negative,Critical
+No public transport near hospital emergency residents suffering daily,Transport,Negative,Low
+Electric pole leaning dangerously on road residents suffering daily,Electricity,Negative,High
+Driver using phone while driving dangerous authorities not responding,Transport,Negative,High
+Divider broken near school dangerous children authorities not responding,Roads,Negative,High
+Manholes open without covers dangerous at night residents suffering daily,Sanitation,Negative,High
+Overhead tank not filled regularly low pressure urgent action needed,Water Supply,Negative,Critical
+No water since morning please help urgently,Water Supply,Negative,High
+No public transport near hospital emergency this has been ignored for weeks,Transport,Negative,High
+Water tanker not coming for 5 days please fix this soon,Water Supply,Negative,Medium
+Mosquito breeding stagnant water disease risk this has been ignored for weeks,Sanitation,Negative,High
+No power supply since 2 days in area this has been ignored for weeks,Electricity,Negative,High
+Bridge near market has cracks urgent repair urgent action needed,Roads,Negative,Critical
+Traffic signals not working at busy junction authorities not responding,Roads,Negative,High
+High tension wire fallen on road dangerous authorities not responding,Electricity,Negative,High
+Tempo drivers harassing passengers extra money please fix this soon,Transport,Negative,Medium
+Sewage overflow outside house very unhygienic authorities not responding,Sanitation,Negative,High
+Mosquito breeding stagnant water disease risk residents suffering daily,Sanitation,Negative,High
+Bus never arrives on time daily problem authorities not responding,Transport,Negative,High
+Leaking water pipe on main road flooding residents suffering daily,Water Supply,Negative,High
+No bus service to our area after 8pm residents suffering daily,Transport,Negative,Low
+Mosquito breeding stagnant water disease risk,Sanitation,Negative,High
+Dead animals near garbage dump not cleared urgent action needed,Sanitation,Negative,Critical
+Public toilet near market extremely dirty unusable please fix this soon,Sanitation,Negative,Medium
+Dangerous pothole near hospital entrance repair,Roads,Negative,Medium
+No electricity since yesterday evening urgent this has been ignored for weeks,Electricity,Negative,High
+Manholes open without covers dangerous at night authorities not responding,Sanitation,Negative,High
+Leaking water pipe on main road flooding,Water Supply,Negative,High
+Road completely broken vehicles getting damaged this has been ignored for weeks,Roads,Negative,High
+Bus overcrowded unsafe for passengers daily,Transport,Negative,Low
+Bus overcrowded unsafe for passengers daily urgent action needed,Transport,Negative,Critical
+Drain overflow flooding our street after rain this has been ignored for weeks,Sanitation,Negative,High
+No water since morning please help urgently authorities not responding,Water Supply,Negative,High
